@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://techs-buddy-frontend.lovable.app/sitemap.xml
+Sitemap: https://techfixapp.com.br/sitemap.xml

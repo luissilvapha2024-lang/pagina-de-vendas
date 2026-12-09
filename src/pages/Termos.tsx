@@ -12,11 +12,11 @@ const Termos = () => {
       <Helmet>
         <title>Termos de Uso — TechFix</title>
         <meta name="description" content="Termos de Uso do TechFix: condições para utilizar nossa plataforma de gestão para assistências técnicas." />
-        <link rel="canonical" href="https://techs-buddy-frontend.lovable.app/termos" />
+        <link rel="canonical" href="https://techfixapp.com.br/termos" />
         <meta property="og:title" content="Termos de Uso — TechFix" />
         <meta property="og:type" content="website" />
         <meta property="og:description" content="Condições para utilizar a plataforma TechFix." />
-        <meta property="og:url" content="https://techs-buddy-frontend.lovable.app/termos" />
+        <meta property="og:url" content="https://techfixapp.com.br/termos" />
       </Helmet>
       {/* Header */}
       <header className="fixed top-0 left-0 right-0 z-50 glass border-b border-border/40">

@@ -12,11 +12,11 @@ const Privacidade = () => {
       <Helmet>
         <title>Política de Privacidade — TechFix</title>
         <meta name="description" content="Saiba como o TechFix coleta, usa e protege seus dados pessoais em conformidade com a LGPD." />
-        <link rel="canonical" href="https://techs-buddy-frontend.lovable.app/privacidade" />
+        <link rel="canonical" href="https://techfixapp.com.br/privacidade" />
         <meta property="og:title" content="Política de Privacidade — TechFix" />
         <meta property="og:type" content="website" />
         <meta property="og:description" content="Como o TechFix trata seus dados pessoais em conformidade com a LGPD." />
-        <meta property="og:url" content="https://techs-buddy-frontend.lovable.app/privacidade" />
+        <meta property="og:url" content="https://techfixapp.com.br/privacidade" />
       </Helmet>
       {/* Header */}
       <header className="fixed top-0 left-0 right-0 z-50 glass border-b border-border/40">

@@ -141,16 +141,16 @@ const Index = () => {
       <Helmet>
         <title>TechFix — Gestão completa para assistências técnicas</title>
         <meta name="description" content="O sistema mais completo e intuitivo para gerenciar ordens de serviço, estoque, financeiro e atendimento da sua assistência técnica. Direto no navegador, sem instalação." />
-        <link rel="canonical" href="https://techs-buddy-frontend.lovable.app/" />
+        <link rel="canonical" href="https://techfixapp.com.br/" />
         <meta property="og:title" content="TechFix — Gestão completa para assistências técnicas" />
         <meta property="og:description" content="Ordens de serviço, CRM, PDV, estoque e financeiro em um só lugar. Direto no navegador, sem instalação." />
-        <meta property="og:url" content="https://techs-buddy-frontend.lovable.app/" />
+        <meta property="og:url" content="https://techfixapp.com.br/" />
         <meta property="og:type" content="website" />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@type": "WebSite",
           "name": "TechFix",
-          "url": "https://techs-buddy-frontend.lovable.app/"
+          "url": "https://techfixapp.com.br/"
         })}</script>
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
