@@ -215,6 +215,7 @@ const Index = () => {
             </motion.div>
             
             <motion.h1 variants={fadeUp} custom={1} className="text-5xl md:text-7xl font-extrabold tracking-tighter leading-[1.1]">
+              <span className="block text-lg md:text-xl font-semibold tracking-normal text-muted-foreground mb-4">TechFix: sistema de gestão para assistências técnicas</span>
               Sua Assistência Técnica em <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-primary/60">
                 outro nível.
