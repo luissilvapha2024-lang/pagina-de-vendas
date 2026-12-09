@@ -14,6 +14,7 @@ const Privacidade = () => {
         <meta name="description" content="Saiba como o TechFix coleta, usa e protege seus dados pessoais em conformidade com a LGPD." />
         <link rel="canonical" href="https://techs-buddy-frontend.lovable.app/privacidade" />
         <meta property="og:title" content="Política de Privacidade — TechFix" />
+        <meta property="og:type" content="website" />
         <meta property="og:description" content="Como o TechFix trata seus dados pessoais em conformidade com a LGPD." />
         <meta property="og:url" content="https://techs-buddy-frontend.lovable.app/privacidade" />
       </Helmet>

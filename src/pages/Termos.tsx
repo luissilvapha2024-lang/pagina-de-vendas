@@ -14,6 +14,7 @@ const Termos = () => {
         <meta name="description" content="Termos de Uso do TechFix: condições para utilizar nossa plataforma de gestão para assistências técnicas." />
         <link rel="canonical" href="https://techs-buddy-frontend.lovable.app/termos" />
         <meta property="og:title" content="Termos de Uso — TechFix" />
+        <meta property="og:type" content="website" />
         <meta property="og:description" content="Condições para utilizar a plataforma TechFix." />
         <meta property="og:url" content="https://techs-buddy-frontend.lovable.app/termos" />
       </Helmet>
